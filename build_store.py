@@ -255,6 +255,31 @@ GUIDES = [
 # store chrome, a canonical URL, and Article JSON-LD. Descriptions are
 # plain summaries of the post's own content — no invented claims.
 BLOGS = [
+    {"slug": "black-friday-2026-online-sales-13-1-billion-november-2026",
+     "title": "Black Friday Online Sales Hit $13.1 Billion — "
+              "a Record Day on the Internet, Not at the Mall",
+     "desc": "Adobe Analytics via Reuters: $13.1 billion in US "
+             "online Black Friday spending, up 11.1%, beating "
+             "the $12.9 billion forecast — while store visits "
+             "ran 2.4% behind last year.",
+     "date": "2026-11-28"},
+    {"slug": "iron-bowl-2026-alabama-auburn-tonight-november-28",
+     "title": "Iron Bowl Tonight: No. 6 Alabama Hosts Auburn "
+              "in Tuscaloosa With Playoff Stakes on the Line",
+     "desc": "The 91st Iron Bowl kicks off at 6:30 p.m. CT on "
+             "ABC at Bryant-Denny Stadium — Alabama 9-2 with a "
+             "playoff bid on the line, Auburn 7-4 and hunting "
+             "its first Tuscaloosa win since 2010.",
+     "date": "2026-11-28"},
+    {"slug": "uganda-first-mrna-ebola-vaccine-trial-november-2026",
+     "title": "Uganda Launches Africa's First Trial of an "
+              "mRNA Ebola Vaccine — 224 Volunteers, Children "
+              "as Young as One",
+     "desc": "UVRI and Moderna launched Africa's first mRNA "
+             "vaccine trial against Bundibugyo Ebola on "
+             "November 27 — an early-stage safety trial aiming "
+             "for 224 volunteers, including children aged 1+.",
+     "date": "2026-11-28"},
     {"slug": "jensen-huang-reinstated-nvidia-ceo-november-2026",
      "title": "Eleven Days Later, Jensen Huang Is Nvidia's CEO Again",
      "desc": "Nvidia reinstated Huang on November 23, eleven days "
