@@ -255,6 +255,18 @@ GUIDES = [
 # store chrome, a canonical URL, and Article JSON-LD. Descriptions are
 # plain summaries of the post's own content — no invented claims.
 BLOGS = [
+    {"slug": "cyber-monday-2026-15-1-billion-forecast-november-30",
+     "title": "Cyber Monday Is Today — Adobe Expects $15.1 Billion Online, the Biggest Day of the Season",
+     "desc": "Adobe forecasts $15.1 billion in US online spending on Cyber Monday, November 30, up 6.2%, with discounts up to 30% and $1.09 billion in pay-later spending.",
+     "date": "2026-11-30"},
+    {"slug": "alabama-no-13-ap-poll-iron-bowl-loss-november-30-2026",
+     "title": "Alabama Falls to No. 13 in the AP Poll After the Iron Bowl Loss to Auburn",
+     "desc": "Alabama plunged seven spots to No. 13 in the AP Top 25 after a 30-23 loss to Auburn — Georgia stays No. 1, Utah No. 2, and Auburn debuts at No. 25.",
+     "date": "2026-11-30"},
+    {"slug": "spacex-tesla-merger-talks-november-30-2026",
+     "title": "SpaceX and Tesla Are Talking Merger — What Is Reported, and What Is Not a Done Deal",
+     "desc": "The Wall Street Journal reports SpaceX and Tesla are discussing an all-stock merger that could be agreed before year-end — talks and committees, not a signed deal.",
+     "date": "2026-11-30"},
     {"slug": "black-friday-2026-online-sales-13-1-billion-november-2026",
      "title": "Black Friday Online Sales Hit $13.1 Billion — "
               "a Record Day on the Internet, Not at the Mall",
