@@ -255,6 +255,18 @@ GUIDES = [
 # store chrome, a canonical URL, and Article JSON-LD. Descriptions are
 # plain summaries of the post's own content — no invented claims.
 BLOGS = [
+    {"slug": "cyber-monday-2026-final-15-6-billion-december-1",
+     "title": "Cyber Monday Closed at $15.6 Billion — Bigger Than Forecast, Biggest Day of 2026",
+     "desc": "Adobe reported Cyber Monday online spending rose 9.5% to $15.6 billion, topping its forecast, with Cyber Week up 9.9% to $48.6 billion.",
+     "date": "2026-12-01"},
+    {"slug": "slopaganda-oxford-word-of-year-2026-december-1",
+     "title": "'Slopaganda' Is Oxford's Word of the Year for 2026 — and It Names the Flood You're Seeing Online",
+     "desc": "Oxford selected slopaganda — low-quality propaganda produced using generative AI — as its 2026 Word of the Year, with usage up 1300%.",
+     "date": "2026-12-01"},
+    {"slug": "anthropic-quantum-encryption-theoretical-crack-december-1-2026",
+     "title": "Anthropic's AI Found a Theoretical Crack in Quantum-Proof Encryption — Your Bank Account Is Not at Risk Today",
+     "desc": "Anthropic released a theoretical quantum algorithm on November 30 targeting structured-lattice encryption — Nature and experts say it poses no practical threat today.",
+     "date": "2026-12-01"},
     {"slug": "cyber-monday-2026-15-1-billion-forecast-november-30",
      "title": "Cyber Monday Is Today — Adobe Expects $15.1 Billion Online, the Biggest Day of the Season",
      "desc": "Adobe forecasts $15.1 billion in US online spending on Cyber Monday, November 30, up 6.2%, with discounts up to 30% and $1.09 billion in pay-later spending.",
