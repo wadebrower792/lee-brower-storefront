@@ -255,6 +255,18 @@ GUIDES = [
 # store chrome, a canonical URL, and Article JSON-LD. Descriptions are
 # plain summaries of the post's own content — no invented claims.
 BLOGS = [
+    {"slug": "warren-buffett-dies-96-berkshire-december-2-2026",
+     "title": "Warren Buffett Dies at 96 — What the Oracle of Omaha Actually Left Behind",
+     "desc": "Berkshire Hathaway confirmed Warren Buffett died December 1 at 96 — Greg Abel succeeded him as CEO at the end of 2025 and Howard Buffett became chairman in September 2026.",
+     "date": "2026-12-02"},
+    {"slug": "waabi-crusoe-autonomous-trucks-cement-data-center-december-2-2026",
+     "title": "Autonomous Trucks Are Now Hauling Cement to Build AI Data Centers in West Texas",
+     "desc": "Waabi and Crusoe announced December 2 that autonomous trucks are delivering cement between Dallas and Crusoe's West Texas data center site — 100,000 truckloads per gigawatt.",
+     "date": "2026-12-02"},
+    {"slug": "amazon-ergo-open-weight-model-reinvent-december-2-2026",
+     "title": "Amazon Ergo Is a 1.1 Trillion-Parameter Open-Weight Model — What That Actually Means",
+     "desc": "AWS unveiled Ergo at re:Invent — 1.1 trillion parameters, 55 billion active per token, over 400 tokens per second on Bedrock, priced at $1/$3 per million tokens.",
+     "date": "2026-12-02"},
     {"slug": "cyber-monday-2026-final-15-6-billion-december-1",
      "title": "Cyber Monday Closed at $15.6 Billion — Bigger Than Forecast, Biggest Day of 2026",
      "desc": "Adobe reported Cyber Monday online spending rose 9.5% to $15.6 billion, topping its forecast, with Cyber Week up 9.9% to $48.6 billion.",
