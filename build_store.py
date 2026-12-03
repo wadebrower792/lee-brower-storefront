@@ -255,6 +255,18 @@ GUIDES = [
 # store chrome, a canonical URL, and Article JSON-LD. Descriptions are
 # plain summaries of the post's own content — no invented claims.
 BLOGS = [
+    {"slug": "challenger-november-2026-job-cuts-75321-ai-december-3",
+     "title": "November Job-Cut Plans Jumped 71% to 75,321 — AI Was Cited for 20,992 of Them",
+     "desc": "Challenger reported December 3 that U.S. employers announced 75,321 job cuts in November, up 71% — market conditions led, AI was cited for 20,992, while year-to-date cuts are down 41%.",
+     "date": "2026-12-03"},
+    {"slug": "wmo-strongest-el-nino-on-record-december-3-2026",
+     "title": "The Strongest El Niño on Record Is Here — WMO Says It Will Last Through at Least March 2027",
+     "desc": "WMO said December 3 this El Niño is the strongest since records began in 1950, with a near-100% chance of lasting through March 2027 and Pacific waters forecast 3.6°C above normal.",
+     "date": "2026-12-03"},
+    {"slug": "nsa-post-quantum-encryption-warning-december-3-2026",
+     "title": "NSA Tells America to Move to Post-Quantum Encryption Now — Eight Tech Giants Agreed in Public",
+     "desc": "The NSA urged an immediate acceleration to NIST post-quantum cryptography on December 3, backed jointly by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle.",
+     "date": "2026-12-03"},
     {"slug": "warren-buffett-dies-96-berkshire-december-2-2026",
      "title": "Warren Buffett Dies at 96 — What the Oracle of Omaha Actually Left Behind",
      "desc": "Berkshire Hathaway confirmed Warren Buffett died December 1 at 96 — Greg Abel succeeded him as CEO at the end of 2025 and Howard Buffett became chairman in September 2026.",
