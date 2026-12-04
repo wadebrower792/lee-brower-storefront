@@ -255,6 +255,18 @@ GUIDES = [
 # store chrome, a canonical URL, and Article JSON-LD. Descriptions are
 # plain summaries of the post's own content — no invented claims.
 BLOGS = [
+    {"slug": "bls-november-2026-jobs-report-minus-6000-december-4",
+     "title": "November Jobs Report: Payrolls Flat at -6,000, Unemployment Slips to 4.0%",
+     "desc": "The BLS reported December 4 that November payrolls were essentially unchanged at -6,000, unemployment was 4.0%, earnings rose 0.2% to $38.10, and September-October were revised down 78,000.",
+     "date": "2026-12-04"},
+    {"slug": "doordash-ai-breach-contact-data-december-4-2026",
+     "title": "DoorDash Says AI Tools Broke Into Its Systems — Contact Info Taken, Passwords and Payment Cards Not",
+     "desc": "DoorDash disclosed attackers used automated AI tools from October 22 to November 25, taking contact info in the US, Australia, Canada and New Zealand — but not passwords, payment cards or bank details.",
+     "date": "2026-12-04"},
+    {"slug": "december-warmup-270-million-record-highs-december-4-2026",
+     "title": "December Is Taking a Detour: Warmth for 270 Million Americans, With Nearly 30 Record Highs in Reach",
+     "desc": "FOX Weather reported December 3 that more than 270 million Americans see above-average temperatures by Friday, Florida reaches the upper 80s, and nearly 30 daily record highs could fall before a cold front arrives.",
+     "date": "2026-12-04"},
     {"slug": "challenger-november-2026-job-cuts-75321-ai-december-3",
      "title": "November Job-Cut Plans Jumped 71% to 75,321 — AI Was Cited for 20,992 of Them",
      "desc": "Challenger reported December 3 that U.S. employers announced 75,321 job cuts in November, up 71% — market conditions led, AI was cited for 20,992, while year-to-date cuts are down 41%.",
