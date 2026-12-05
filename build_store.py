@@ -255,6 +255,18 @@ GUIDES = [
 # store chrome, a canonical URL, and Article JSON-LD. Descriptions are
 # plain summaries of the post's own content — no invented claims.
 BLOGS = [
+    {"slug": "tsmc-fifth-arizona-fab-100-billion-december-5-2026",
+     "title": "TSMC Broke Ground on Its Fifth Arizona Fab — and Added Another $100 Billion",
+     "desc": "TSMC broke ground December 4 on its fifth Arizona fab and dedicated its South Campus — Reuters reported an additional $100 billion, taking total U.S. investment to $365 billion, on a 2,000-acre Phoenix campus projected to create over 40,000 construction jobs.",
+     "date": "2026-12-05"},
+    {"slug": "pearl-harbor-85th-remembrance-december-7-2026-how-to-watch",
+     "title": "Pearl Harbor at 85: The December 6–8 Ceremonies, and How to Watch From Home",
+     "desc": "The 85th Pearl Harbor remembrance runs December 6–8 under the theme Courage of Commitment — main ceremony December 7 at 7:30 a.m. Hawaii time, with USS Utah, USS Oklahoma and Blackened Canteen ceremonies and livestreams for viewers at home.",
+     "date": "2026-12-05"},
+    {"slug": "november-2026-first-month-past-2-degrees-copernicus-december-5",
+     "title": "November Was the First Month on Record Past 2 Degrees — What the Data Actually Says",
+     "desc": "Copernicus data reported by the AP show November 2026 averaged more than 2.05°C above pre-industrial levels — the first month past 2 degrees, beating the December 2023 record by over a quarter degree, years ahead of model midpoints.",
+     "date": "2026-12-05"},
     {"slug": "bls-november-2026-jobs-report-minus-6000-december-4",
      "title": "November Jobs Report: Payrolls Flat at -6,000, Unemployment Slips to 4.0%",
      "desc": "The BLS reported December 4 that November payrolls were essentially unchanged at -6,000, unemployment was 4.0%, earnings rose 0.2% to $38.10, and September-October were revised down 78,000.",
