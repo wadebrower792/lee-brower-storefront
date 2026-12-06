@@ -255,6 +255,18 @@ GUIDES = [
 # store chrome, a canonical URL, and Article JSON-LD. Descriptions are
 # plain summaries of the post's own content — no invented claims.
 BLOGS = [
+    {"slug": "gaia-2-billion-star-map-december-6-2026",
+     "title": "Gaia Just Mapped About 2 Billion Stars — Half of an 11-Year Survey",
+     "desc": "ESA's Gaia mission released half of its 11-year dataset, mapping about 2 billion stars — pointing to thousands of new possible exoplanets and the largest set of dormant black holes yet found around other stars.",
+     "date": "2026-12-06"},
+    {"slug": "jones-walker-survey-70-percent-ai-rfis-18-percent-error-december-6-2026",
+     "title": "70% of Construction Firms Now Use AI on RFIs — and 18% Say an AI Error Hit a Bid or Schedule",
+     "desc": "Jones Walker's 2026 survey of 125 U.S. construction executives found 70% use or pilot AI on RFIs and submittals, 67% on takeoffs, and 18% said an AI error affected a bid, schedule or decision in the prior 12 months.",
+     "date": "2026-12-06"},
+    {"slug": "december-sat-free-score-reports-deadline-december-14-2026",
+     "title": "Took the SAT on December 5? Your Free Score-Send Window Closes December 14 — Before Scores Arrive",
+     "desc": "December 5 SAT takers can choose four free score recipients through December 14, but scores release December 18 — MIT accepts self-reported scores at application while Princeton, if scores are submitted, wants them sent directly.",
+     "date": "2026-12-06"},
     {"slug": "tsmc-fifth-arizona-fab-100-billion-december-5-2026",
      "title": "TSMC Broke Ground on Its Fifth Arizona Fab — and Added Another $100 Billion",
      "desc": "TSMC broke ground December 4 on its fifth Arizona fab and dedicated its South Campus — Reuters reported an additional $100 billion, taking total U.S. investment to $365 billion, on a 2,000-acre Phoenix campus projected to create over 40,000 construction jobs.",
