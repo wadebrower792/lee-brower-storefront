@@ -255,6 +255,18 @@ GUIDES = [
 # store chrome, a canonical URL, and Article JSON-LD. Descriptions are
 # plain summaries of the post's own content — no invented claims.
 BLOGS = [
+    {"slug": "college-football-playoff-bracket-december-6-2026-georgia-utah",
+     "title": "College Football Playoff Bracket Is Set: Georgia Is No. 1, Indiana Is on the Road",
+     "desc": "The CFP committee revealed the final bracket December 6: Georgia, Utah, Notre Dame and Wake Forest get byes, Boise State takes the No. 12 seed as the top Group of 6 team, and USC is the first team out — first round December 18-19, title game January 25 in Las Vegas.",
+     "date": "2026-12-07"},
+    {"slug": "siloam-springs-ef3-tornado-december-6-2026-200-buildings",
+     "title": "An EF3 Tornado Tore Through Siloam Springs at 12:26 a.m. — More Than 200 Buildings Damaged, No Deaths Reported",
+     "desc": "The National Weather Service said an EF3 tornado hit Siloam Springs, Arkansas, at 12:26 a.m. December 6 — more than 200 buildings destroyed or damaged, 10 homes, 7 businesses and 35 multifamily residences destroyed, 25-30 people taken for treatment, and no deaths reported, per the AP.",
+     "date": "2026-12-07"},
+    {"slug": "schumer-wont-seek-reelection-2028-december-6-2026",
+     "title": "Schumer Says He Won't Run in 2028: \"This Is Where We Pass the Baton\"",
+     "desc": "Sen. Chuck Schumer, 76, announced December 6 he will not seek reelection in 2028 — days after Democrats elected him majority leader for the next Congress after winning 56 Senate seats — setting up open races for his seat and for Senate Democratic leader, per the AP.",
+     "date": "2026-12-07"},
     {"slug": "gaia-2-billion-star-map-december-6-2026",
      "title": "Gaia Just Mapped About 2 Billion Stars — Half of an 11-Year Survey",
      "desc": "ESA's Gaia mission released half of its 11-year dataset, mapping about 2 billion stars — pointing to thousands of new possible exoplanets and the largest set of dormant black holes yet found around other stars.",
