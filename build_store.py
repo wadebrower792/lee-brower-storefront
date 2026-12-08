@@ -255,6 +255,18 @@ GUIDES = [
 # store chrome, a canonical URL, and Article JSON-LD. Descriptions are
 # plain summaries of the post's own content — no invented claims.
 BLOGS = [
+    {"slug": "physical-ai-1-trillion-cognizant-december-8-2026",
+     "title": "Physical AI Puts Another $1 Trillion of U.S. Work Within Reach — and Construction Jumps From 13% to 43%",
+     "desc": "Cognizant research released December 8 estimates physical AI puts an additional $1 trillion in U.S. labor value within reach — average exposure rises from 39% to 52%, construction climbs from 13% to 43%, yet only 5% of physical and hybrid tasks are fully automatable.",
+     "date": "2026-12-08"},
+    {"slug": "fed-meeting-december-8-2026-rate-decision-tomorrow",
+     "title": "The Fed Meets Today, Decides Tomorrow — Markets Expect a Rate Hike, and Futures Pointed Higher This Morning",
+     "desc": "The Fed meets December 8 with a rate decision expected December 9 — traders priced a 95% chance of a 25-basis-point hike per CME FedWatch via Investopedia, Nasdaq 100 futures were up 0.7%, the 10-year yield was 5.013%, WTI was $82.50 and bitcoin held near $48,000.",
+     "date": "2026-12-08"},
+    {"slug": "social-security-december-9-2026-first-payment-ssi-twice",
+     "title": "Social Security: The First December Check Lands Tomorrow, December 9 — and SSI Recipients Get Paid Twice This Month",
+     "desc": "Per the SSA schedule reported by CPA Practice Advisor, December Social Security payments land December 9, 16 and 23 by birth date, pre-May 1997 recipients were paid December 3, and SSI recipients get a second payment December 31 — their January 2027 benefit arriving early, not a bonus.",
+     "date": "2026-12-08"},
     {"slug": "college-football-playoff-bracket-december-6-2026-georgia-utah",
      "title": "College Football Playoff Bracket Is Set: Georgia Is No. 1, Indiana Is on the Road",
      "desc": "The CFP committee revealed the final bracket December 6: Georgia, Utah, Notre Dame and Wake Forest get byes, Boise State takes the No. 12 seed as the top Group of 6 team, and USC is the first team out — first round December 18-19, title game January 25 in Las Vegas.",

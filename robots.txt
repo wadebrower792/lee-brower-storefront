@@ -8,5 +8,3 @@ User-agent: *
 Allow: /
 
 Sitemap: https://wadebrower792.github.io/lee-brower-storefront/sitemap.xml
-
-Disallow: /lc-a41724bfed6a6df8/
