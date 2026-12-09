@@ -255,6 +255,18 @@ GUIDES = [
 # store chrome, a canonical URL, and Article JSON-LD. Descriptions are
 # plain summaries of the post's own content — no invented claims.
 BLOGS = [
+    {"slug": "construction-ai-46-percent-field-data-gap-december-9-2026",
+     "title": "Construction AI Use Nearly Doubled to 46% — but Only 42% of Firms Give Field Workers Real-Time Data",
+     "desc": "Autodesk and Deloitte Australia's 2026 report, released December 8 and surveyed across 954 Asia-Pacific firms, found AI/ML adoption at 46% (up from about 25% in 2023), yet only 42% give field workers real-time data and 25% still rely mainly on paper — advanced firms finished 82% of projects on time versus 76%.",
+     "date": "2026-12-09"},
+    {"slug": "fed-decision-day-markets-december-9-2026-futures-lower",
+     "title": "Fed Decision Day Is Here: Futures Point Lower This Morning Ahead of the 2 p.m. Announcement",
+     "desc": "Investopedia's December 9 morning brief: Nasdaq 100 futures down 0.6%, S&P 500 down 0.3%, Dow down 0.4%, the 10-year yield at 4.980%, WTI at $82.64, Nvidia up about 2% awaiting its delayed filing, Lululemon down about 5%, and Broadcom expected to report $34.88 billion in revenue after the bell — ahead of the Fed's 2 p.m. decision and Chair Warsh's 2:30 press conference.",
+     "date": "2026-12-09"},
+    {"slug": "sba-loans-stop-saturday-shutdown-deadline-december-9-2026",
+     "title": "SBA Loan Approvals Could Stop Saturday if Congress Misses Friday's Funding Deadline",
+     "desc": "FunderIntel reported December 9 that funding runs out at midnight Friday, the House votes today on a stopgap through March 19, 2027, and if funding lapses the SBA's shutdown plan stops new 7(a) and 504 approvals — during the 2025 shutdown the SBA estimated about 320 businesses a day could not get roughly $170 million in loans.",
+     "date": "2026-12-09"},
     {"slug": "physical-ai-1-trillion-cognizant-december-8-2026",
      "title": "Physical AI Puts Another $1 Trillion of U.S. Work Within Reach — and Construction Jumps From 13% to 43%",
      "desc": "Cognizant research released December 8 estimates physical AI puts an additional $1 trillion in U.S. labor value within reach — average exposure rises from 39% to 52%, construction climbs from 13% to 43%, yet only 5% of physical and hybrid tasks are fully automatable.",
