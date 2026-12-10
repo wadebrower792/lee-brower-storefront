@@ -255,6 +255,18 @@ GUIDES = [
 # store chrome, a canonical URL, and Article JSON-LD. Descriptions are
 # plain summaries of the post's own content — no invented claims.
 BLOGS = [
+    {"slug": "bls-november-2026-cpi-down-0-1-percent-december-10-2026",
+     "title": "November Prices Fell 0.1% \u2014 but the Year Still Shows 3.7% Inflation",
+     "desc": "BLS reported December 10 that CPI-U fell 0.1% in November as gasoline dropped 8.6%, yet prices were up 3.7% over 12 months, energy up 13.9%, food up 3.4%, and core inflation up 2.9%.",
+     "date": "2026-12-10"},
+    {"slug": "fed-raises-rates-4-to-4-25-percent-12-0-december-10-2026",
+     "title": "The Fed Raised Rates to 4% to 4.25% \u2014 a Unanimous 12-0 Vote",
+     "desc": "The Federal Reserve's December 9 FOMC statement: a 12-0 vote to raise the federal funds target range a quarter point to 4 to 4-1/4 percent, with inflation still elevated above the 2 percent goal.",
+     "date": "2026-12-10"},
+    {"slug": "miter-intelligence-contractor-payroll-ai-december-10-2026",
+     "title": "Miter Put an AI Assistant in the Contractor Payroll Office \u2014 and It Waits for Approval",
+     "desc": "Miter announced December 9 that Miter Intelligence works from live payroll, HR, time, job cost and spend data, shows the source behind numbers, queues fixes, and waits for human approval before changes.",
+     "date": "2026-12-10"},
     {"slug": "construction-ai-46-percent-field-data-gap-december-9-2026",
      "title": "Construction AI Use Nearly Doubled to 46% — but Only 42% of Firms Give Field Workers Real-Time Data",
      "desc": "Autodesk and Deloitte Australia's 2026 report, released December 8 and surveyed across 954 Asia-Pacific firms, found AI/ML adoption at 46% (up from about 25% in 2023), yet only 42% give field workers real-time data and 25% still rely mainly on paper — advanced firms finished 82% of projects on time versus 76%.",
