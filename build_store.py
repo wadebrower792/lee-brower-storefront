@@ -255,6 +255,18 @@ GUIDES = [
 # store chrome, a canonical URL, and Article JSON-LD. Descriptions are
 # plain summaries of the post's own content — no invented claims.
 BLOGS = [
+    {"slug": "time-person-of-year-2026-dario-amodei-december-11-2026",
+     "title": "TIME Picked an AI Builder for 2026 \u2014 Dario Amodei, and It Is Not an Award",
+     "desc": "TIME named Anthropic co-founder and CEO Dario Amodei its 2026 Person of the Year on December 10, stressing the pick measures influence for better or worse, not honor; the cover story drew on two interviews with Amodei and more than 40 other people.",
+     "date": "2026-12-11"},
+    {"slug": "nscale-monarch-data-center-pause-financing-december-11-2026",
+     "title": "A West Virginia AI Data Center Is Pausing in Stages \u2014 the Financing Is Not Closed",
+     "desc": "Nscale said December 9 it is beginning a managed ramp-down at Monarch Compute Campus, with work pausing in stages until project financing closes, expected in the first quarter of 2027, while critical crews stay for safety and compliance.",
+     "date": "2026-12-11"},
+    {"slug": "trace-act-ai-download-registration-december-11-2026",
+     "title": "The TRACE Act Would Put a Name on Powerful AI Downloads \u2014 Here Is What Its Sponsors Said",
+     "desc": "Reps. Gottheimer and Moolenaar introduced the TRACE Act December 9 to require platforms like Hugging Face and GitHub to register uploads and downloads of powerful foreign-adversary AI models, agents and hacking tools; it is an introduced bill, not law.",
+     "date": "2026-12-11"},
     {"slug": "bls-november-2026-cpi-down-0-1-percent-december-10-2026",
      "title": "November Prices Fell 0.1% \u2014 but the Year Still Shows 3.7% Inflation",
      "desc": "BLS reported December 10 that CPI-U fell 0.1% in November as gasoline dropped 8.6%, yet prices were up 3.7% over 12 months, energy up 13.9%, food up 3.4%, and core inflation up 2.9%.",
