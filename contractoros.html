@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ContractorOS — opening…</title>
+<style>body{font-family:system-ui,sans-serif;margin:3em auto;max-width:34em;padding:0 1em;color:#e8c15a;background:#111}a{color:#e8c15a}</style>
+<script>
+fetch('contractoros-address.json', {cache: 'no-store'})
+  .then(function(r){ return r.json(); })
+  .then(function(d){ if (d && d.backend) { window.location.replace(d.backend + '/'); } else { showFallback(); } })
+  .catch(function(){ showFallback(); });
+function showFallback(){
+  document.getElementById('msg').innerHTML = 'The office is reconnecting. Wait a moment, then <a href="contractoros.html">tap here to try again</a>.';
+}
+</script>
+</head>
+<body>
+<p id="msg">Opening ContractorOS…</p>
+</body>
+</html>
