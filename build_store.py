@@ -1627,6 +1627,8 @@ SHIRT_GROUPS = [
         ("got-nuts-tote", "Got Nuts? Tote Bag", "Nutty Buddy canvas tote.", "$24.99"),
         ("squirrel-dad-black-tee", "Squirrel Dad Tee — Black", "Raised by a squirrel.", "$27.99"),
         ("tail-up-worries-down-navy-hoodie", "Tail Up, Worries Down Hoodie — Navy", "Nutty Buddy pullover hoodie.", "$44.99"),
+        ("nutty-face-tail-tee-front-back", "Nutty Face & Tail Tee — Black", "Nutty's face on the front, his tail on the back.", "$27.99"),
+        ("nutty-face-tail-hoodie-front-back", "Nutty Face & Tail Hoodie — Navy", "Nutty's face on the front, his tail on the back.", "$44.99"),
     ]),
 ]
 
