@@ -38,6 +38,11 @@ CSV_PATH = ROOT / "products.csv"
 COVERS_MAP_PATH = ROOT / "covers_map.json"
 SITE_BASE = "https://wadebrower792.github.io/lee-brower-storefront"
 GUMROAD_BASE = "https://wadebrower.gumroad.com/l/"
+# NinjaPOD Quick Store: paste Lee's Quick Store URL here when his account
+# exists, rerun build_store.py, and every shirt buy button goes live.
+# Empty = honest "Dropping soon" state linking back to the storefront.
+QUICKSTORE_URL = ""
+SHIRT_PRICE = "$27.99"
 SITE_NAME = "Lee Brower Storefront"
 HERO_IMG = "assets/hero.webp"
 LOGO_IMG = "assets/logo.webp"
@@ -193,6 +198,7 @@ def write_sitemap(rows: list) -> int:
         urls.append((f"{SITE_BASE}/products/{f.name}", "weekly", "0.8", None))
     for f in sorted((ROOT / "compare").glob("*.html")):
         urls.append((f"{SITE_BASE}/compare/{f.name}", "weekly", "0.8", None))
+    urls.append((f"{SITE_BASE}/shirts.html", "weekly", "0.9", None))
     urls.append((f"{SITE_BASE}/terms.html", "yearly", "0.5", None))
     urls.append((f"{SITE_BASE}/qr-codes.html", "weekly", "0.8", None))
     urls.append((f"{SITE_BASE}/ironport-v1.html", "weekly", "0.8", None))
@@ -1315,7 +1321,7 @@ a{color:var(--gold)}
 nav.cats{position:sticky;top:0;z-index:40;background:rgba(9,11,15,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .cats-in{max-width:1280px;margin:0 auto;padding:.55rem 1.25rem;display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center}
 .chip{background:#1b2230;color:var(--txt);border:1px solid #2c3648;border-radius:999px;padding:.5rem 1.05rem;font-size:.93rem;cursor:pointer;min-height:48px;display:inline-flex;align-items:center;transition:border-color .2s,background .2s}
-.chip:hover{border-color:var(--gold)}
+.chip:hover{border-color:var(--gold)}a.chip{text-decoration:none}
 .chip.on{background:var(--gold);color:var(--ink);font-weight:700;border-color:var(--gold)}
 main{max-width:1280px;margin:0 auto;padding:0 1.25rem 1rem}
 .sec-head{display:flex;align-items:center;gap:.85rem;margin:2.6rem 0 1.15rem}
@@ -1382,7 +1388,7 @@ JS = """
 (function(){
   var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
   var sections = Array.prototype.slice.call(document.querySelectorAll('.shelf-sec'));
-  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
   var search = document.getElementById('search');
   var noresults = document.getElementById('noresults');
   var filter = 'all';
@@ -1502,6 +1508,7 @@ def render_page(lang: str, rows: list, featured: list, by_cat: dict,
     for c in cats:
         local = i18n.CATEGORIES[lang].get(c, c)
         nav.append(f'<button class="chip" data-filter="{esc(local)}">{esc(local)}</button>')
+    nav.append(f'<a class="chip" href="{prefix}shirts.html">Shirts &amp; Merch</a>')
     sections = [section_html("Featured", featured, lang, feat=True)]
     # Category sections include featured products too (as dup cards), so a
     # flagship is findable by scrolling its category, not only on the
@@ -1564,6 +1571,125 @@ def render_page(lang: str, rows: list, featured: list, by_cat: dict,
 '''
 
 
+# --- Shirts & Merch page (Lee, Dec 31 2026) -------------------------------
+# Every shirt mockup gets a spot on the storefront. Cards show the
+# suggested price; buy buttons stay in an honest "Dropping soon" state
+# until QUICKSTORE_URL (top of this file) is set to Lee's NinjaPOD
+# Quick Store URL — that one swap turns every buy button live.
+SHIRT_GROUPS = [
+    ("Faith & Trade", [
+        ("iron-sharpens-iron", "Iron Sharpens Iron Tee", "Proverbs 27:17 trade badge — crossed framing hammers over a saw blade."),
+        ("hard-hat-skull", "Hard Hat Required Tee", "Dirt Under My Nails skull in a battered hard hat, crossed hammer and wrench."),
+        ("american-craftsman", "American Craftsman Tee", "Distressed flag wrapped around a framing hammer and level."),
+        ("god-builds-here", "God Builds Here Tee", "Matthew 7:24 — black hard hat with a glowing golden cross."),
+        ("built-from-ground-up", "Built from the Ground Up Tee", "Excavator digging against a blazing sunset, for operators and dirt workers."),
+        ("king-of-kings", "King of Kings Tee", "Bold collegiate lettering, hazard stripes, golden crown."),
+        ("built-on-the-rock", "Built on the Rock Tee", "Matthew 7:24 — a house on a rock foundation at sunrise."),
+        ("american-trade-strong", "American Made Trade Strong Tee", "Trade-pride badge for the crew that builds America."),
+        ("armor-of-god", "Armor of God Tee", "Ephesians 6 — put on the full armor."),
+    ]),
+    ("GROSS MODE", [
+        ("001-construction-lee", "GROSS MODE 001 — Construction Lee", "Series One. Measure twice, make a mess once!"),
+        ("002-cyber-cindy", "GROSS MODE 002 — Cyber Cindy", "Series One, original GROSS MODE character."),
+        ("003-drone-danny", "GROSS MODE 003 — Drone Danny", "Series One, original GROSS MODE character."),
+        ("004-weldin-wally", "GROSS MODE 004 — Weldin' Wally", "Series One, original GROSS MODE character."),
+        ("005-demolition-diva", "GROSS MODE 005 — Demolition Diva", "Series One, original GROSS MODE character."),
+        ("006-roofin-ricky", "GROSS MODE 006 — Roofin' Ricky", "Series One, original GROSS MODE character."),
+        ("007-pipe-dreamin-pam", "GROSS MODE 007 — Pipe Dreamin' Pam", "Series One, original GROSS MODE character."),
+        ("008-hackin-hank", "GROSS MODE 008 — Hackin' Hank", "Series One, original GROSS MODE character."),
+        ("009-safety-sam", "GROSS MODE 009 — Safety Sam", "Series One, original GROSS MODE character."),
+    ]),
+    ("Siteworx", [
+        ("01-classic-logo-white", "Siteworx Classic Logo Tee — White", "Siteworx Southern Division, Milton, Florida. Company logo front."),
+        ("02-classic-logo-navy", "Siteworx Classic Logo Tee — Navy", "Siteworx Southern Division, Milton, Florida. Company logo front."),
+        ("03-services-stack-black", "Siteworx Services Stack Tee — Black", "Concrete · Demolition · Civil · Excavation."),
+        ("04-night-pour-black", "Siteworx Night Pour Tee — Black", "Night slab pour under the work lights, company logo."),
+        ("05-excavation-grey", "Siteworx Excavation Tee — Grey", "Excavator bucket dumping red dirt, company logo."),
+        ("06-badge-white", "Siteworx Badge Tee — White", "Circular company badge, logo center."),
+    ]),
+]
+
+
+def write_shirts() -> int:
+    live = bool(QUICKSTORE_URL)
+    btn_href = QUICKSTORE_URL if live else "./"
+    btn_text = "Buy this shirt" if live else "Dropping soon — watch the store"
+    note = ("Printed to order and shipped by our print partner. "
+            "Pick your size at checkout." if live else
+            "These shirts are printed to order. The shirt store opens "
+            "shortly — every card here flips to a live buy button the "
+            "moment it does. Nothing on this page takes an order today.")
+    sections = []
+    total = 0
+    for group, items in SHIRT_GROUPS:
+        cards = []
+        for slug, name, desc in items:
+            total += 1
+            cards.append(
+                f'<div class="card"><div class="shot">'
+                f'<img src="merch/shirts/{slug}.webp" alt="{esc(name)} mockup" '
+                f'loading="lazy" decoding="async"></div>'
+                f'<h3>{esc(name)}</h3><p>{esc(desc)}</p>'
+                f'<div class="price">{SHIRT_PRICE}</div>'
+                f'<a class="go" href="{esc(btn_href)}">{btn_text}</a></div>')
+        sections.append(
+            f'<h2 class="sec">{esc(group)}</h2>'
+            f'<div class="grid">{"".join(cards)}</div>')
+    page = f"""<!DOCTYPE html>
+<!-- Generated by build_store.py — shirt data lives in SHIRT_GROUPS there. -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shirts &amp; Merch — Faith &amp; Trade, GROSS MODE, Siteworx — Lee Brower Storefront</title>
+<meta name="description" content="Shirts by Wade Lee Brower Jr: faith and trade tees, GROSS MODE Series One characters, and Siteworx Southern Division company shirts. Printed to order.">
+<link rel="canonical" href="{SITE_BASE}/shirts.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lee Brower Storefront">
+<meta property="og:title" content="Shirts &amp; Merch — Lee Brower Storefront">
+<meta property="og:description" content="Faith and trade tees, GROSS MODE Series One, and Siteworx company shirts — printed to order.">
+<meta property="og:url" content="{SITE_BASE}/shirts.html">
+<meta property="og:image" content="{SITE_BASE}/merch/shirts/iron-sharpens-iron.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>:root{{--bg:#0e1116;--card:#171c24;--gold:#d4a94e;--txt:#eef1f6;--mut:#9aa3b2}}
+*{{box-sizing:border-box;margin:0;padding:0}}
+body{{background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;padding:0 0 4rem}}
+header{{max-width:1100px;margin:0 auto;padding:3rem 1.25rem 2rem;text-align:center}}
+header h1{{font-size:2rem;letter-spacing:.5px}}header h1 span{{color:var(--gold)}}
+header p{{color:var(--mut);max-width:680px;margin:1rem auto 0}}
+main{{max-width:1100px;margin:0 auto;padding:0 1.25rem}}
+h2.sec{{margin:2.4rem 0 1rem;font-size:1.35rem;border-bottom:2px solid var(--gold);display:inline-block;padding-bottom:.25rem}}
+.grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem}}
+.card{{background:var(--card);border:1px solid #232a36;border-radius:10px;padding:1.2rem;display:flex;flex-direction:column}}
+.card .shot{{margin:-1.2rem -1.2rem 1.05rem;border-radius:10px 10px 0 0;overflow:hidden;background:#131820}}
+.card .shot img{{display:block;width:100%;height:auto}}
+.card h3{{font-size:1.05rem;margin-bottom:.4rem}}
+.card p{{color:var(--mut);font-size:.92rem;flex:1}}
+.price{{color:var(--gold);font-weight:700;font-size:1.1rem;margin:.7rem 0}}
+.card a.go{{background:#232a36;color:var(--txt);text-align:center;padding:.65rem;border-radius:7px;text-decoration:none;font-weight:600}}
+.card a.go:hover{{background:var(--gold);color:#111}}
+.crumb{{max-width:1100px;margin:0 auto;padding:1.2rem 1.25rem 0;color:var(--mut);font-size:.9rem}}
+.crumb a{{color:var(--gold);text-decoration:none}}
+footer{{max-width:1100px;margin:3rem auto 0;padding:0 1.25rem;color:var(--mut);font-size:.85rem}}
+footer a{{color:var(--gold);text-decoration:none}}
+</style>
+</head>
+<body>
+<nav class="crumb"><a href="./">Lee Brower Storefront</a> · Shirts &amp; Merch</nav>
+<header><h1>Shirts &amp; <span>Merch</span></h1><p>{note}</p></header>
+<main>
+{"".join(sections)}
+<p style="margin-top:2rem"><a href="./" style="color:var(--gold)">← Back to all products</a> · <a href="products/merch.html" style="color:var(--gold)">More merch &amp; physical goods</a></p>
+</main>
+<footer>Lee Brower Storefront — <a href="./">all products</a> · <a href="https://wadebrower.gumroad.com/">Gumroad store</a> · <a href="terms.html">House Terms</a></footer>
+</body>
+</html>
+"""
+    (ROOT / "shirts.html").write_text(page, encoding="utf-8")
+    return total
+
+
+
 def main() -> None:
     rows = [r for r in csv.DictReader(CSV_PATH.open(newline="", encoding="utf-8"))
             if r["status"] == "live"]
@@ -1590,6 +1716,8 @@ def main() -> None:
         out.write_text(page, encoding="utf-8")
         print(f"generated {out.relative_to(ROOT)}: {len(page.encode('utf-8'))} bytes")
 
+    n_shirts = write_shirts()
+    print(f"generated shirts.html: {n_shirts} shirts")
     write_guides()
     write_blogs()
     n_urls = write_sitemap(rows)

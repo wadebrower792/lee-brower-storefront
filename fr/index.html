@@ -51,7 +51,7 @@ a{color:var(--gold)}
 nav.cats{position:sticky;top:0;z-index:40;background:rgba(9,11,15,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .cats-in{max-width:1280px;margin:0 auto;padding:.55rem 1.25rem;display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center}
 .chip{background:#1b2230;color:var(--txt);border:1px solid #2c3648;border-radius:999px;padding:.5rem 1.05rem;font-size:.93rem;cursor:pointer;min-height:48px;display:inline-flex;align-items:center;transition:border-color .2s,background .2s}
-.chip:hover{border-color:var(--gold)}
+.chip:hover{border-color:var(--gold)}a.chip{text-decoration:none}
 .chip.on{background:var(--gold);color:var(--ink);font-weight:700;border-color:var(--gold)}
 main{max-width:1280px;margin:0 auto;padding:0 1.25rem 1rem}
 .sec-head{display:flex;align-items:center;gap:.85rem;margin:2.6rem 0 1.15rem}
@@ -127,7 +127,7 @@ footer a:hover{text-decoration:underline}
 <div class="searchbar"><input id="search" type="search" placeholder="Rechercher dans la boutique…" aria-label="Rechercher des produits"></div>
 </div>
 </header>
-<nav class="cats" aria-label="Catégories"><div class="cats-in"><button class="chip on" data-filter="all">Tous les produits</button><button class="chip" data-filter="Featured">À la une</button><button class="chip" data-filter="Outils pour Entrepreneurs">Outils pour Entrepreneurs</button><button class="chip" data-filter="Applications et Logiciels">Applications et Logiciels</button><button class="chip" data-filter="Packs de Prompts">Packs de Prompts</button><button class="chip" data-filter="Cours et Cinéma">Cours et Cinéma</button><button class="chip" data-filter="Livres et Foi">Livres et Foi</button><button class="chip" data-filter="Jeux">Jeux</button><button class="chip" data-filter="Produits Dérivés">Produits Dérivés</button><button class="chip" data-filter="Autres">Autres</button></div></nav>
+<nav class="cats" aria-label="Catégories"><div class="cats-in"><button class="chip on" data-filter="all">Tous les produits</button><button class="chip" data-filter="Featured">À la une</button><button class="chip" data-filter="Outils pour Entrepreneurs">Outils pour Entrepreneurs</button><button class="chip" data-filter="Applications et Logiciels">Applications et Logiciels</button><button class="chip" data-filter="Packs de Prompts">Packs de Prompts</button><button class="chip" data-filter="Cours et Cinéma">Cours et Cinéma</button><button class="chip" data-filter="Livres et Foi">Livres et Foi</button><button class="chip" data-filter="Jeux">Jeux</button><button class="chip" data-filter="Produits Dérivés">Produits Dérivés</button><button class="chip" data-filter="Autres">Autres</button><a class="chip" href="../shirts.html">Shirts &amp; Merch</a></div></nav>
 <main id="store">
 <section class="shelf-sec" id="featured">
 <div class="sec-head"><span class="sec-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg></span><h2>À la une</h2><span class="sec-count">6</span><span class="sec-rule"></span></div>
@@ -904,7 +904,7 @@ footer a:hover{text-decoration:underline}
 (function(){
   var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
   var sections = Array.prototype.slice.call(document.querySelectorAll('.shelf-sec'));
-  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
   var search = document.getElementById('search');
   var noresults = document.getElementById('noresults');
   var filter = 'all';
