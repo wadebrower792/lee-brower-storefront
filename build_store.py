@@ -41,7 +41,7 @@ GUMROAD_BASE = "https://wadebrower.gumroad.com/l/"
 # NinjaPOD Quick Store: paste Lee's Quick Store URL here when his account
 # exists, rerun build_store.py, and every shirt buy button goes live.
 # Empty = honest "Dropping soon" state linking back to the storefront.
-QUICKSTORE_URL = ""
+QUICKSTORE_URL = "https://stores.ninjapod.com/nutty-buddy-merch"
 SHIRT_PRICE = "$27.99"
 SITE_NAME = "Lee Brower Storefront"
 HERO_IMG = "assets/hero.webp"
@@ -1661,15 +1661,23 @@ SHIRT_GROUPS = [
 ]
 
 
+# Slugs actually live/buyable in the NinjaPOD Quick Store (Dec 31 2026).
+# Only these get live buy buttons — no false advertising for the rest.
+LIVE_SHIRT_SLUGS = {
+    "nutty-face-tail-tee", "nutty-face-tail-hoodie",
+    "nutty-face-tail-crewneck", "nutty-face-tail-longsleeve",
+    "nutty-face-tail-tank", "nutty-face-tail-kids-tee",
+    "nutty-face-tail-womens-tee", "nutty-face-tail-polo",
+    "nutty-face-tail-jacket", "nutty-face-tail-tote",
+    "nutty-face-tail-cap",
+}
+
+
 def write_shirts() -> int:
-    live = bool(QUICKSTORE_URL)
-    btn_href = QUICKSTORE_URL if live else "./"
-    btn_text = "Buy this shirt" if live else "Dropping soon — watch the store"
-    note = ("Printed to order and shipped by our print partner. "
-            "Pick your size at checkout." if live else
-            "These shirts are printed to order. The shirt store opens "
-            "shortly — every card here flips to a live buy button the "
-            "moment it does. Nothing on this page takes an order today.")
+    note = ("The Nutty Buddy Face & Tail line is live now — printed to "
+            "order and shipped by NinjaPOD, pick your size at checkout. "
+            "Everything else on this page is dropping soon as it loads "
+            "into the store.")
     sections = []
     total = 0
     for group, items in SHIRT_GROUPS:
@@ -1678,6 +1686,9 @@ def write_shirts() -> int:
             slug, name, desc = item[:3]
             price = item[3] if len(item) > 3 else SHIRT_PRICE
             total += 1
+            is_live = slug in LIVE_SHIRT_SLUGS and bool(QUICKSTORE_URL)
+            btn_href = QUICKSTORE_URL if is_live else "./"
+            btn_text = "Buy now — NinjaPOD store" if is_live else "Dropping soon — watch the store"
             cards.append(
                 f'<div class="card"><div class="shot">'
                 f'<img src="merch/shirts/{slug}.webp" alt="{esc(name)} mockup" '
