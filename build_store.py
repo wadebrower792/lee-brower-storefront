@@ -1646,6 +1646,17 @@ SHIRT_GROUPS = [
         ("nutty-everything-green-cap", "Nutty Buddy Face Cap — Green", "Nutty profile on a green cap.", "$29.99"),
         ("nutty-face-front-tail-back-tee", "Nutty Face Front Tail Back Tee", "His face staring at you on the front, his back and tail on the back.", "$29.99"),
         ("nutty-face-front-tail-back-hoodie", "Nutty Face Front Tail Back Hoodie", "His face on the front, his back and tail on the back of the hoodie.", "$47.99"),
+        ("nutty-face-tail-tee", "Nutty Buddy Face & Tail Tee", "His face staring at you on the front, his back and tail on the back. Nutty Buddy.", "$29.99"),
+        ("nutty-face-tail-hoodie", "Nutty Buddy Face & Tail Hoodie", "Face on the front, back and tail on the back of the hoodie.", "$47.99"),
+        ("nutty-face-tail-crewneck", "Nutty Buddy Face & Tail Crewneck", "Face on the front, back and tail on the back.", "$42.99"),
+        ("nutty-face-tail-longsleeve", "Nutty Buddy Face & Tail Long Sleeve", "Face on the front, back and tail on the back.", "$37.99"),
+        ("nutty-face-tail-tank", "Nutty Buddy Face & Tail Tank", "Face on the front, back and tail on the back.", "$27.99"),
+        ("nutty-face-tail-kids-tee", "Nutty Buddy Face & Tail Kids Tee", "Face on the front, back and tail on the back.", "$27.99"),
+        ("nutty-face-tail-womens-tee", "Nutty Buddy Face & Tail Women's Tee", "Face on the front, back and tail on the back.", "$27.99"),
+        ("nutty-face-tail-polo", "Nutty Buddy Face & Tail Polo", "Face on the front, back and tail on the back.", "$42.99"),
+        ("nutty-face-tail-jacket", "Nutty Buddy Face & Tail Jacket", "Face on the front, back and tail on the back.", "$57.99"),
+        ("nutty-face-tail-tote", "Nutty Buddy Face & Tail Tote Bag", "His face on one side, his back and tail on the other.", "$27.99"),
+        ("nutty-face-tail-cap", "Nutty Buddy Face Cap", "Nutty Buddy staring straight at you on a cap.", "$29.99"),
     ]),
 ]
 
