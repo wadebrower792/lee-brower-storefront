@@ -1610,6 +1610,7 @@ SHIRT_GROUPS = [
     ("Nutty & Nutmeg", [
         ("nutty-buddy-1-black-tee", "Nutty Buddy Tee — Black", "The real Nutty, Lee's squirrel. Help me buy my nuts.", "$27.99"),
         ("nutty-buddy-2-navy-hoodie", "Nutty Buddy Hoodie — Navy", "The real Nutty on a pullover hoodie.", "$44.99"),
+        ("nutty-buddy-1-navy-hoodie", "Nutty Buddy Hoodie — Navy (Profile)", "The real Nutty in profile on a pullover hoodie. Help me buy my nuts.", "$44.99"),
         ("nutty-buddy-2-canvas-tote", "Nutty Buddy Tote Bag", "The real Nutty on a canvas tote.", "$24.99"),
         ("nutty-buddy-3-canvas-tote", "Nutty Buddy Tote Bag — Snack Time", "Nutty with a snack, canvas tote.", "$24.99"),
         ("nutty-buddy-4-green-cap", "Nutty Buddy Cap — Green", "Nutty head-perch on a green cap.", "$29.99"),
