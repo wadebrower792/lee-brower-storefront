@@ -1552,6 +1552,15 @@ def render_page(lang: str, rows: list, featured: list, by_cat: dict,
 <h1>Lee Brower <span>Storefront</span></h1>
 <p class="tagline">{esc(ch["tagline"])}</p>
 <p class="hero-meta">{esc(meta["hero_meta"].format(n=len(rows)))}</p>
+<div style="margin:1.2rem auto 0;max-width:860px;background:rgba(23,28,36,.92);border:2px solid #d4a94e;border-radius:14px;padding:1rem">
+<p style="font-size:1.35rem;font-weight:800;color:#fff">🐿️ Nutty Buddy Merch — now live on NinjaPOD</p>
+<p style="color:#d7dce6;margin:.4rem 0 .8rem">The real Nutty, face on the front, tail on the back. Tees, hoodies, totes, caps &amp; more — printed to order, shipped to you.</p>
+<p><a href="https://stores.ninjapod.com/nutty-buddy-merch" style="display:inline-block;background:#d4a94e;color:#111;font-weight:800;padding:.7rem 1.2rem;border-radius:8px;text-decoration:none;margin:.2rem">Shop Nutty Buddy Merch on NinjaPOD</a> <a href="{prefix}shirts.html" style="display:inline-block;background:#232a36;color:#fff;font-weight:700;padding:.7rem 1.2rem;border-radius:8px;text-decoration:none;margin:.2rem">See all shirts &amp; merch</a></p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.7rem;margin-top:1rem;text-align:left">
+<a href="https://stores.ninjapod.com/nutty-buddy-merch" style="color:#fff;text-decoration:none"><img src="{prefix}merch/shirts/nutty-face-tail-tee.webp" alt="Nutty Buddy Face and Tail Tee" style="width:100%;border-radius:8px"><br><strong>Nutty Face &amp; Tail Tee</strong><br><span style="color:#d4a94e;font-weight:700">$29.99 — Buy now</span></a>
+<a href="https://stores.ninjapod.com/nutty-buddy-merch" style="color:#fff;text-decoration:none"><img src="{prefix}merch/shirts/nutty-face-tail-hoodie.webp" alt="Nutty Buddy Face and Tail Hoodie" style="width:100%;border-radius:8px"><br><strong>Nutty Face &amp; Tail Hoodie</strong><br><span style="color:#d4a94e;font-weight:700">$47.99 — Buy now</span></a>
+<a href="https://stores.ninjapod.com/nutty-buddy-merch" style="color:#fff;text-decoration:none"><img src="{prefix}merch/shirts/nutty-face-tail-tote.webp" alt="Nutty Buddy Face and Tail Tote Bag" style="width:100%;border-radius:8px"><br><strong>Nutty Face &amp; Tail Tote</strong><br><span style="color:#d4a94e;font-weight:700">$27.99 — Buy now</span></a>
+</div></div>
 <div class="searchbar"><input id="search" type="search" placeholder="{esc(ch["search_ph"])}" aria-label="{esc(ch["search_label"])}"></div>
 </div>
 </header>
@@ -1697,7 +1706,25 @@ def write_shirts() -> int:
             "next.")
     sections = []
     total = 0
-    for group, items in SHIRT_GROUPS:
+    # Nutty first (Lee Dec 31 2026); live face/tail 11 first within it;
+    # duplicate dropping-soon face/tail variants removed.
+    _dupes = {"nutty-face-tail-tee-front-back",
+              "nutty-face-tail-hoodie-front-back",
+              "nutty-face-front-tail-back-tee",
+              "nutty-face-front-tail-back-hoodie"}
+    _live_order = ["nutty-face-tail-tee", "nutty-face-tail-hoodie",
+                   "nutty-face-tail-crewneck", "nutty-face-tail-longsleeve",
+                   "nutty-face-tail-tank", "nutty-face-tail-kids-tee",
+                   "nutty-face-tail-womens-tee", "nutty-face-tail-polo",
+                   "nutty-face-tail-jacket", "nutty-face-tail-tote",
+                   "nutty-face-tail-cap"]
+    _groups = sorted(SHIRT_GROUPS,
+                     key=lambda g: 0 if g[0] == "Nutty & Nutmeg" else 1)
+    for group, items in _groups:
+        items = [i for i in items if i[0] not in _dupes]
+        if group == "Nutty & Nutmeg":
+            items = sorted(items, key=lambda i: _live_order.index(i[0])
+                           if i[0] in _live_order else 99)
         cards = []
         for item in items:
             slug, name, desc = item[:3]
@@ -1722,15 +1749,15 @@ def write_shirts() -> int:
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shirts &amp; Merch — Faith &amp; Trade, GROSS MODE, Siteworx — Lee Brower Storefront</title>
-<meta name="description" content="Shirts by Wade Lee Brower Jr: faith and trade tees, GROSS MODE Series One characters, and Siteworx Southern Division company shirts. Printed to order.">
+<title>Nutty Buddy Merch on NinjaPOD — Shirts &amp; Merch — Lee Brower Storefront</title>
+<meta name="description" content="Nutty Buddy Merch live on NinjaPOD: the real Nutty face-and-tail tees, hoodies, totes and caps, plus Nutmeg, faith and trade, GROSS MODE and Siteworx shirts. Printed to order.">
 <link rel="canonical" href="{SITE_BASE}/shirts.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lee Brower Storefront">
-<meta property="og:title" content="Shirts &amp; Merch — Lee Brower Storefront">
-<meta property="og:description" content="Faith and trade tees, GROSS MODE Series One, and Siteworx company shirts — printed to order.">
+<meta property="og:title" content="Nutty Buddy Merch on NinjaPOD — Lee Brower Storefront">
+<meta property="og:description" content="The real Nutty, face front and tail back — live now on NinjaPOD, plus faith, GROSS MODE and Siteworx shirts.">
 <meta property="og:url" content="{SITE_BASE}/shirts.html">
-<meta property="og:image" content="{SITE_BASE}/merch/shirts/iron-sharpens-iron.webp">
+<meta property="og:image" content="{SITE_BASE}/merch/shirts/nutty-face-tail-tee.webp">
 <meta name="twitter:card" content="summary_large_image">
 <style>:root{{--bg:#0e1116;--card:#171c24;--gold:#d4a94e;--txt:#eef1f6;--mut:#9aa3b2}}
 *{{box-sizing:border-box;margin:0;padding:0}}
@@ -1757,7 +1784,12 @@ footer a{{color:var(--gold);text-decoration:none}}
 </head>
 <body>
 <nav class="crumb"><a href="./">Lee Brower Storefront</a> · Shirts &amp; Merch</nav>
-<header><h1>Shirts &amp; <span>Merch</span></h1><p>{note}</p></header>
+<header><h1>Nutty Buddy <span>Merch</span></h1>
+<div style="margin:1rem auto;max-width:760px;background:#171c24;border:2px solid var(--gold);border-radius:14px;padding:1.1rem">
+<p style="font-size:1.25rem;font-weight:800">🐿️ Nutty Buddy Merch is live on NinjaPOD</p>
+<p style="margin:.5rem 0">Help me buy my nuts — tees, hoodies, totes, caps and more, printed to order and shipped by NinjaPOD.</p>
+<p><a href="https://stores.ninjapod.com/nutty-buddy-merch" style="display:inline-block;background:var(--gold);color:#111;font-weight:800;padding:.7rem 1.2rem;border-radius:8px;text-decoration:none">Shop the NinjaPOD store</a></p></div>
+<p>{note}</p></header>
 <main>
 {"".join(sections)}
 <p style="margin-top:2rem"><a href="./" style="color:var(--gold)">← Back to all products</a> · <a href="products/merch.html" style="color:var(--gold)">More merch &amp; physical goods</a></p>
