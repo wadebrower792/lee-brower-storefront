@@ -1589,15 +1589,15 @@ SHIRT_GROUPS = [
         ("armor-of-god", "Armor of God Tee", "Ephesians 6 — put on the full armor."),
     ]),
     ("GROSS MODE", [
-        ("001-construction-lee", "GROSS MODE 001 — Construction Lee", "Series One. Measure twice, make a mess once!"),
-        ("002-cyber-cindy", "GROSS MODE 002 — Cyber Cindy", "Series One, original GROSS MODE character."),
-        ("003-drone-danny", "GROSS MODE 003 — Drone Danny", "Series One, original GROSS MODE character."),
-        ("004-weldin-wally", "GROSS MODE 004 — Weldin' Wally", "Series One, original GROSS MODE character."),
-        ("005-demolition-diva", "GROSS MODE 005 — Demolition Diva", "Series One, original GROSS MODE character."),
-        ("006-roofin-ricky", "GROSS MODE 006 — Roofin' Ricky", "Series One, original GROSS MODE character."),
-        ("007-pipe-dreamin-pam", "GROSS MODE 007 — Pipe Dreamin' Pam", "Series One, original GROSS MODE character."),
-        ("008-hackin-hank", "GROSS MODE 008 — Hackin' Hank", "Series One, original GROSS MODE character."),
-        ("009-safety-sam", "GROSS MODE 009 — Safety Sam", "Series One, original GROSS MODE character."),
+        ("001-construction-lee", "GROSS MODE 001 — Construction Lee", "Series One. Measure twice, make a mess once!", "$29.99"),
+        ("002-cyber-cindy", "GROSS MODE 002 — Cyber Cindy", "Series One, original GROSS MODE character.", "$29.99"),
+        ("003-drone-danny", "GROSS MODE 003 — Drone Danny", "Series One, original GROSS MODE character.", "$29.99"),
+        ("004-weldin-wally", "GROSS MODE 004 — Weldin' Wally", "Series One, original GROSS MODE character.", "$29.99"),
+        ("005-demolition-diva", "GROSS MODE 005 — Demolition Diva", "Series One, original GROSS MODE character.", "$29.99"),
+        ("006-roofin-ricky", "GROSS MODE 006 — Roofin' Ricky", "Series One, original GROSS MODE character.", "$29.99"),
+        ("007-pipe-dreamin-pam", "GROSS MODE 007 — Pipe Dreamin' Pam", "Series One, original GROSS MODE character.", "$29.99"),
+        ("008-hackin-hank", "GROSS MODE 008 — Hackin' Hank", "Series One, original GROSS MODE character.", "$29.99"),
+        ("009-safety-sam", "GROSS MODE 009 — Safety Sam", "Series One, original GROSS MODE character.", "$29.99"),
     ]),
     ("Siteworx", [
         ("01-classic-logo-white", "Siteworx Classic Logo Tee — White", "Siteworx Southern Division, Milton, Florida. Company logo front."),
@@ -1681,12 +1681,17 @@ LIVE_SHIRT_SLUGS = {
     # only the matching card gets a buy button — golden-acorn/picnic/
     # prays cards stay dropping-soon until those designs load.
     "nutmeg-shares-canvas-tote",
+    # GROSS MODE Series One 9 front/back tees live Dec 31 2026 ($29.99)
+    "001-construction-lee", "002-cyber-cindy", "003-drone-danny",
+    "004-weldin-wally", "005-demolition-diva", "006-roofin-ricky",
+    "007-pipe-dreamin-pam", "008-hackin-hank", "009-safety-sam",
 }
 
 
 def write_shirts() -> int:
     note = ("Live now: Nutty Buddy Face & Tail, Nutmeg Shares, the "
-            "faith & trade tees, and Siteworx company shirts — printed "
+            "faith & trade tees, Siteworx company shirts, and GROSS MODE "
+            "Series One front/back tees — printed "
             "to order and shipped by NinjaPOD, pick your size at "
             "checkout. Cards marked dropping soon load into the store "
             "next.")
