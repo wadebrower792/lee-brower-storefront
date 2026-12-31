@@ -1619,6 +1619,14 @@ SHIRT_GROUPS = [
         ("nutmeg-picnic-navy-hoodie", "Nutmeg Picnic Hoodie — Navy", "Nutmeg picnic art on a pullover hoodie.", "$44.99"),
         ("nutmeg-shares-canvas-tote", "Nutmeg Shares Tote Bag", "Nutmeg shares, canvas tote.", "$24.99"),
         ("nutmeg-prays-green-cap", "Nutmeg Prays Cap — Green", "Nutmeg prays, green cap.", "$29.99"),
+        ("i-heart-squirrels-black-tee", "I Heart Squirrels Tee — Black", "Nutty facing forward. I heart squirrels.", "$27.99"),
+        ("i-heart-nutty-buddy-navy-hoodie", "I Heart Nutty Buddy Hoodie — Navy", "Nutty facing forward on a pullover hoodie.", "$44.99"),
+        ("help-me-buy-my-nuts-tote", "Help Me Buy My Nuts Tote Bag", "Nutty Buddy canvas tote.", "$24.99"),
+        ("certified-nut-inspector-black-tee", "Certified Nut Inspector Tee — Black", "Nutty, Badge No. 001.", "$27.99"),
+        ("nuttys-nest-navy-hoodie", "Nutty's Nest Hoodie — Navy", "Home is where Nutty perches.", "$44.99"),
+        ("got-nuts-tote", "Got Nuts? Tote Bag", "Nutty Buddy canvas tote.", "$24.99"),
+        ("squirrel-dad-black-tee", "Squirrel Dad Tee — Black", "Raised by a squirrel.", "$27.99"),
+        ("tail-up-worries-down-navy-hoodie", "Tail Up, Worries Down Hoodie — Navy", "Nutty Buddy pullover hoodie.", "$44.99"),
     ]),
 ]
 
