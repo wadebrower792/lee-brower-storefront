@@ -1670,14 +1670,26 @@ LIVE_SHIRT_SLUGS = {
     "nutty-face-tail-womens-tee", "nutty-face-tail-polo",
     "nutty-face-tail-jacket", "nutty-face-tail-tote",
     "nutty-face-tail-cap",
+    # Faith/trade 6 (tee+hoodie live Dec 31 2026)
+    "iron-sharpens-iron", "hard-hat-skull", "american-craftsman",
+    "god-builds-here", "built-from-ground-up", "king-of-kings",
+    # Siteworx 6 (tee+hoodie live Dec 31 2026)
+    "01-classic-logo-white", "02-classic-logo-navy",
+    "03-services-stack-black", "04-night-pour-black",
+    "05-excavation-grey", "06-badge-white",
+    # Nutmeg Shares line live (tee/hoodie/sweatshirt/kids/cap/tote);
+    # only the matching card gets a buy button — golden-acorn/picnic/
+    # prays cards stay dropping-soon until those designs load.
+    "nutmeg-shares-canvas-tote",
 }
 
 
 def write_shirts() -> int:
-    note = ("The Nutty Buddy Face & Tail line is live now — printed to "
-            "order and shipped by NinjaPOD, pick your size at checkout. "
-            "Everything else on this page is dropping soon as it loads "
-            "into the store.")
+    note = ("Live now: Nutty Buddy Face & Tail, Nutmeg Shares, the "
+            "faith & trade tees, and Siteworx company shirts — printed "
+            "to order and shipped by NinjaPOD, pick your size at "
+            "checkout. Cards marked dropping soon load into the store "
+            "next.")
     sections = []
     total = 0
     for group, items in SHIRT_GROUPS:
