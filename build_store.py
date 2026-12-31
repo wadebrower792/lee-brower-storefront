@@ -1607,6 +1607,18 @@ SHIRT_GROUPS = [
         ("05-excavation-grey", "Siteworx Excavation Tee — Grey", "Excavator bucket dumping red dirt, company logo."),
         ("06-badge-white", "Siteworx Badge Tee — White", "Circular company badge, logo center."),
     ]),
+    ("Nutty & Nutmeg", [
+        ("nutty-buddy-1-black-tee", "Nutty Buddy Tee — Black", "The real Nutty, Lee's squirrel. Help me buy my nuts.", "$27.99"),
+        ("nutty-buddy-2-navy-hoodie", "Nutty Buddy Hoodie — Navy", "The real Nutty on a pullover hoodie.", "$44.99"),
+        ("nutty-buddy-2-canvas-tote", "Nutty Buddy Tote Bag", "The real Nutty on a canvas tote.", "$24.99"),
+        ("nutty-buddy-3-canvas-tote", "Nutty Buddy Tote Bag — Snack Time", "Nutty with a snack, canvas tote.", "$24.99"),
+        ("nutty-buddy-4-green-cap", "Nutty Buddy Cap — Green", "Nutty head-perch on a green cap.", "$29.99"),
+        ("nutmeg-golden-acorn-black-tee", "Nutmeg Golden Acorn Tee — Black", "Nutmeg from the Nutty & Nutmeg cartoons.", "$27.99"),
+        ("nutmeg-picnic-black-tee", "Nutmeg Picnic Tee — Black", "Nutmeg picnic art from the cartoons.", "$27.99"),
+        ("nutmeg-picnic-navy-hoodie", "Nutmeg Picnic Hoodie — Navy", "Nutmeg picnic art on a pullover hoodie.", "$44.99"),
+        ("nutmeg-shares-canvas-tote", "Nutmeg Shares Tote Bag", "Nutmeg shares, canvas tote.", "$24.99"),
+        ("nutmeg-prays-green-cap", "Nutmeg Prays Cap — Green", "Nutmeg prays, green cap.", "$29.99"),
+    ]),
 ]
 
 
@@ -1623,14 +1635,16 @@ def write_shirts() -> int:
     total = 0
     for group, items in SHIRT_GROUPS:
         cards = []
-        for slug, name, desc in items:
+        for item in items:
+            slug, name, desc = item[:3]
+            price = item[3] if len(item) > 3 else SHIRT_PRICE
             total += 1
             cards.append(
                 f'<div class="card"><div class="shot">'
                 f'<img src="merch/shirts/{slug}.webp" alt="{esc(name)} mockup" '
                 f'loading="lazy" decoding="async"></div>'
                 f'<h3>{esc(name)}</h3><p>{esc(desc)}</p>'
-                f'<div class="price">{SHIRT_PRICE}</div>'
+                f'<div class="price">{price}</div>'
                 f'<a class="go" href="{esc(btn_href)}">{btn_text}</a></div>')
         sections.append(
             f'<h2 class="sec">{esc(group)}</h2>'
