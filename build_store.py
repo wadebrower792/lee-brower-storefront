@@ -1629,6 +1629,10 @@ SHIRT_GROUPS = [
         ("tail-up-worries-down-navy-hoodie", "Tail Up, Worries Down Hoodie — Navy", "Nutty Buddy pullover hoodie.", "$44.99"),
         ("nutty-face-tail-tee-front-back", "Nutty Face & Tail Tee — Black", "Nutty's face on the front, his tail on the back.", "$27.99"),
         ("nutty-face-tail-hoodie-front-back", "Nutty Face & Tail Hoodie — Navy", "Nutty's face on the front, his tail on the back.", "$44.99"),
+        ("nutty-cutout-navy-hoodie", "Nutty Cutout Hoodie — Navy", "Just Nutty himself, no background, printed on a pullover hoodie.", "$44.99"),
+        ("nutty-cutout-tail-black-tee", "Nutty Cutout Tail Tee — Black", "Just Nutty and that tail, no background.", "$27.99"),
+        ("nutty-cutout-canvas-tote", "Nutty Cutout Tote Bag", "Just Nutty himself on a canvas tote, no background.", "$24.99"),
+        ("nutty-cutout-tail-grey-hoodie", "Nutty Cutout Tail Hoodie — Grey", "Nutty's tail down the front of a grey pullover hoodie.", "$44.99"),
     ]),
 ]
 
