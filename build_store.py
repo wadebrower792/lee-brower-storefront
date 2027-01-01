@@ -1586,6 +1586,19 @@ def render_page(lang: str, rows: list, featured: list, by_cat: dict,
 # until QUICKSTORE_URL (top of this file) is set to Lee's NinjaPOD
 # Quick Store URL — that one swap turns every buy button live.
 SHIRT_GROUPS = [
+    ("Valentine's Day — Order by February 1", [
+        ("valentine-nuts-about-you-tee", "I'm Nuts About You Tee — Black", "80s school Valentine card front with the real Nutty, To/From card back. Order by February 1 for Valentine's delivery.", "$27.99"),
+        ("valentine-nuts-about-you-hoodie", "I'm Nuts About You Hoodie — Black", "Same Nutty Valentine card front and To/From back on a black hoodie. Order by February 1.", "$44.99"),
+        ("valentine-sweetest-nut-tee", "You're the Sweetest Nut in the Tree Tee — Black", "Nutmeg Valentine card front, To/From card back. Order by February 1 for Valentine's delivery.", "$27.99"),
+        ("valentine-nutty-about-each-other-tee", "Nutty About Each Other Tee — Black", "Nutty and Nutmeg couple Valentine card front, To/From back. Order by February 1.", "$27.99"),
+        ("valentine-nutty-about-each-other-hoodie", "Nutty About Each Other Hoodie — Black", "Nutty and Nutmeg couple card front and To/From back on a black hoodie. Order by February 1.", "$44.99"),
+        ("valentine-love-never-fails-tee", "Love Never Fails Tee — Black", "1 Corinthians 13:8 Valentine card front, To/From card back. Order by February 1.", "$27.99"),
+        ("valentine-love-never-fails-hoodie", "Love Never Fails Hoodie — Black", "1 Corinthians 13:8 card front and To/From back on a black hoodie. Order by February 1.", "$44.99"),
+        ("valentine-so-loved-tee", "So Loved Tee — Black", "John 3:16 Valentine card front, To/From card back. Order by February 1.", "$27.99"),
+        ("valentine-be-my-valentine-tee", "Be My Valentine Retro Tee — Black", "80s rainbow school-card front, To/From card back. Order by February 1.", "$27.99"),
+        ("valentine-lets-get-nuts-tee", "Let's Get Nuts Be Mine Tee — Black", "Nutty Valentine card front, To/From card back. Order by February 1.", "$27.99"),
+        ("valentine-you-nailed-it-tee", "You Nailed It Valentine Tee — Black", "Carpenter Valentine card front, To/From card back. Built to last. Order by February 1.", "$27.99"),
+    ]),
     ("Faith & Trade", [
         ("iron-sharpens-iron", "Iron Sharpens Iron Tee", "Proverbs 27:17 trade badge — crossed framing hammers over a saw blade."),
         ("hard-hat-skull", "Hard Hat Required Tee", "Dirt Under My Nails skull in a battered hard hat, crossed hammer and wrench."),
@@ -1704,11 +1717,34 @@ LIVE_SHIRT_SLUGS = {
     "squirrel-dad-black-tee", "got-nuts-black-tee",
     "built-in-america-1776-2026-tee", "hold-my-sweet-tea-tee",
     "faith-tote-colossians-3-23",
+    # Valentine's Day 8 tees + 3 hoodies live Jan 1 2027
+    "valentine-nuts-about-you-tee", "valentine-nuts-about-you-hoodie",
+    "valentine-sweetest-nut-tee", "valentine-nutty-about-each-other-tee",
+    "valentine-nutty-about-each-other-hoodie",
+    "valentine-love-never-fails-tee", "valentine-love-never-fails-hoodie",
+    "valentine-so-loved-tee", "valentine-be-my-valentine-tee",
+    "valentine-lets-get-nuts-tee", "valentine-you-nailed-it-tee",
+}
+
+# Direct NinjaPOD product pages where known (Valentine's, Jan 1 2027);
+# other live cards link to the store front.
+LIVE_PRODUCT_URLS = {
+    "valentine-nuts-about-you-tee": QUICKSTORE_URL + "/products/f8d610eb-35eb-43b3-9b4c-141c8b935b42",
+    "valentine-nuts-about-you-hoodie": QUICKSTORE_URL + "/products/062b7cb6-19df-4acd-933a-2ce79433dc39",
+    "valentine-sweetest-nut-tee": QUICKSTORE_URL + "/products/6b29749d-3038-49f1-a8e9-19bcb082c613",
+    "valentine-nutty-about-each-other-tee": QUICKSTORE_URL + "/products/f5d66e80-272d-4f05-8060-7f4a5e89a172",
+    "valentine-nutty-about-each-other-hoodie": QUICKSTORE_URL + "/products/564174fd-7210-4c0e-94e4-2bf28524bfe3",
+    "valentine-love-never-fails-tee": QUICKSTORE_URL + "/products/e047f820-66ac-456c-99ef-b69793357b25",
+    "valentine-love-never-fails-hoodie": QUICKSTORE_URL + "/products/13341069-d0d0-4e42-9979-579579bee699",
+    "valentine-so-loved-tee": QUICKSTORE_URL + "/products/493e5ae7-8ffb-4198-b143-ee0c2ec777c2",
+    "valentine-be-my-valentine-tee": QUICKSTORE_URL + "/products/9de63a5b-95eb-4629-92da-ebe5d04281fd",
+    "valentine-lets-get-nuts-tee": QUICKSTORE_URL + "/products/0c7f8fd2-5297-4a5f-bfba-215fee446653",
+    "valentine-you-nailed-it-tee": QUICKSTORE_URL + "/products/a19520c9-b236-4d0a-91f6-5a63c4faf0a1",
 }
 
 
 def write_shirts() -> int:
-    note = ("Live now: Nutty Buddy Face & Tail, Nutmeg Shares, the "
+    note = ("Live now: the Valentine's Day card shirts (order by February 1 for Valentine's delivery), Nutty Buddy Face & Tail, Nutmeg Shares, the "
             "faith & trade tees, the Nutty humor tees, Built in America, "
             "Hold My Sweet Tea, the faith tote, Siteworx company shirts, "
             "and GROSS MODE "
@@ -1731,7 +1767,7 @@ def write_shirts() -> int:
                    "nutty-face-tail-jacket", "nutty-face-tail-tote",
                    "nutty-face-tail-cap"]
     _groups = sorted(SHIRT_GROUPS,
-                     key=lambda g: 0 if g[0] == "Nutty & Nutmeg" else 1)
+                     key=lambda g: 0 if g[0] == "Nutty & Nutmeg" else (1 if g[0].startswith("Valentine") else 2))
     for group, items in _groups:
         items = [i for i in items if i[0] not in _dupes]
         if group == "Nutty & Nutmeg":
@@ -1743,7 +1779,7 @@ def write_shirts() -> int:
             price = item[3] if len(item) > 3 else SHIRT_PRICE
             total += 1
             is_live = slug in LIVE_SHIRT_SLUGS and bool(QUICKSTORE_URL)
-            btn_href = QUICKSTORE_URL if is_live else "./"
+            btn_href = LIVE_PRODUCT_URLS.get(slug, QUICKSTORE_URL) if is_live else "./"
             btn_text = "Buy now — NinjaPOD store" if is_live else "Dropping soon — watch the store"
             cards.append(
                 f'<div class="card"><div class="shot">'
