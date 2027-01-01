@@ -1596,6 +1596,11 @@ SHIRT_GROUPS = [
         ("measure-twice-cut-once-tee", "Measure Twice Cut Once Tee — Black", "Measure twice, cut once. Blue-Collar Brotherhood.", "$27.99"),
         ("raised-by-builders-tee", "Raised By Builders Tee — Black", "Raised by builders — hard work is heritage. Blue-Collar Brotherhood.", "$27.99"),
         ("square-it-build-it-sign-it-tee", "Square It Build It Sign It Tee — Black", "Square it. Build it. Sign it. Do the work right.", "$27.99"),
+        ("master-built-hoodie", "Master Built Hoodie — Black", "Master Built, carpenter by trade, on a black hoodie (graphic shown). Blue-Collar Brotherhood.", "$44.99"),
+        ("built-it-myself-hoodie", "Built It Myself Hoodie — Black", "Built it myself — trade pride, on a black hoodie (graphic shown). Blue-Collar Brotherhood.", "$44.99"),
+        ("measure-twice-cut-once-hoodie", "Measure Twice Cut Once Hoodie — Black", "Measure twice, cut once, on a black hoodie (graphic shown). Blue-Collar Brotherhood.", "$44.99"),
+        ("raised-by-builders-hoodie", "Raised By Builders Hoodie — Black", "Raised by builders — hard work is heritage, on a black hoodie (graphic shown). Blue-Collar Brotherhood.", "$44.99"),
+        ("square-it-build-it-sign-it-hoodie", "Square It Build It Sign It Hoodie — Black", "Square it. Build it. Sign it. Do the work right, on a black hoodie (graphic shown).", "$44.99"),
     ]),
     ("Valentine's Day — Order by February 1", [
         ("valentine-nuts-about-you-tee", "I'm Nuts About You Tee — Black", "80s school Valentine card front with the real Nutty, To/From card back. Order by February 1 for Valentine's delivery.", "$27.99"),
@@ -1741,6 +1746,10 @@ LIVE_SHIRT_SLUGS = {
     "master-built-tee", "built-it-myself-tee",
     "measure-twice-cut-once-tee", "raised-by-builders-tee",
     "square-it-build-it-sign-it-tee",
+    # Blue-Collar Brotherhood hoodies live Jan 1 2027 ($44.99)
+    "master-built-hoodie", "built-it-myself-hoodie",
+    "measure-twice-cut-once-hoodie", "raised-by-builders-hoodie",
+    "square-it-build-it-sign-it-hoodie",
 }
 
 # Direct NinjaPOD product pages where known (Valentine's, Jan 1 2027);
@@ -1766,11 +1775,16 @@ LIVE_PRODUCT_URLS = {
     "measure-twice-cut-once-tee": QUICKSTORE_URL + "/products/14ce08bf-ee7a-4f6f-872d-5bc6f9cdbd8d",
     "raised-by-builders-tee": QUICKSTORE_URL + "/products/637330d0-9a1b-4b5c-a0e2-1a3f7d53a4b3",
     "square-it-build-it-sign-it-tee": QUICKSTORE_URL + "/products/21a58301-a3cd-4bd9-81ab-d3d6d0efc6b3",
+    "master-built-hoodie": QUICKSTORE_URL + "/products/7efcb865-fa8b-41a8-ac79-735153eed56d",
+    "built-it-myself-hoodie": QUICKSTORE_URL + "/products/3a8f7657-1bd7-4d51-996c-c091fa23fda4",
+    "measure-twice-cut-once-hoodie": QUICKSTORE_URL + "/products/00e60828-a71a-475c-b90b-450e8899dc6e",
+    "raised-by-builders-hoodie": QUICKSTORE_URL + "/products/9e1ca79f-ce43-41e2-b9e1-d68cf7b449da",
+    "square-it-build-it-sign-it-hoodie": QUICKSTORE_URL + "/products/46a83e18-33ce-4fb6-91f3-c1ff2bdc9681",
 }
 
 
 def write_shirts() -> int:
-    note = ("Live now: Built By Hand, I'll Be In My Office, the Blue-Collar Brotherhood tees, the Valentine's Day card shirts (order by February 1 for Valentine's delivery), Nutty Buddy Face & Tail, Nutmeg Shares, the "
+    note = ("Live now: Built By Hand, I'll Be In My Office, the Blue-Collar Brotherhood tees and hoodies, the Valentine's Day card shirts (order by February 1 for Valentine's delivery), Nutty Buddy Face & Tail, Nutmeg Shares, the "
             "faith & trade tees, the Nutty humor tees, Built in America, "
             "Hold My Sweet Tea, the faith tote, Siteworx company shirts, "
             "and GROSS MODE "
