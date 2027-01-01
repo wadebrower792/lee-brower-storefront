@@ -1596,6 +1596,9 @@ SHIRT_GROUPS = [
         ("built-on-the-rock", "Built on the Rock Tee", "Matthew 7:24 — a house on a rock foundation at sunrise."),
         ("american-trade-strong", "American Made Trade Strong Tee", "Trade-pride badge for the crew that builds America."),
         ("armor-of-god", "Armor of God Tee", "Ephesians 6 — put on the full armor."),
+        ("built-in-america-1776-2026-tee", "Built in America 1776–2026 Tee — Black", "250 years of builders. Built by hand, proud of it — master carpenter edition.", "$29.99"),
+        ("hold-my-sweet-tea-tee", "Hold My Sweet Tea Tee — Black", "Hold my sweet tea, I got a board to cut. Southern built, sawdust proud.", "$27.99"),
+        ("faith-tote-colossians-3-23", "Built by Hand, Worked by Faith Tote Bag", "Natural canvas tote — Colossians 3:23. Faith, family, truth.", "$24.99"),
     ]),
     ("GROSS MODE", [
         ("001-construction-lee", "GROSS MODE 001 — Construction Lee", "Series One. Measure twice, make a mess once!", "$29.99"),
@@ -1635,6 +1638,8 @@ SHIRT_GROUPS = [
         ("nuttys-nest-navy-hoodie", "Nutty's Nest Hoodie — Navy", "Home is where Nutty perches.", "$44.99"),
         ("got-nuts-tote", "Got Nuts? Tote Bag", "Nutty Buddy canvas tote.", "$24.99"),
         ("squirrel-dad-black-tee", "Squirrel Dad Tee — Black", "Raised by a squirrel.", "$27.99"),
+        ("help-me-buy-my-nuts-black-tee", "Help Me Buy My Nuts Tee — Black", "Nutty himself, with one simple request. Help me buy my nuts.", "$27.99"),
+        ("got-nuts-black-tee", "Got Nuts? Tee — Black", "Nutty turned around, asking the important question. Got nuts?", "$27.99"),
         ("tail-up-worries-down-navy-hoodie", "Tail Up, Worries Down Hoodie — Navy", "Nutty Buddy pullover hoodie.", "$44.99"),
         ("nutty-face-tail-tee-front-back", "Nutty Face & Tail Tee — Black", "Nutty's face on the front, his tail on the back.", "$27.99"),
         ("nutty-face-tail-hoodie-front-back", "Nutty Face & Tail Hoodie — Navy", "Nutty's face on the front, his tail on the back.", "$44.99"),
@@ -1694,12 +1699,19 @@ LIVE_SHIRT_SLUGS = {
     "001-construction-lee", "002-cyber-cindy", "003-drone-danny",
     "004-weldin-wally", "005-demolition-diva", "006-roofin-ricky",
     "007-pipe-dreamin-pam", "008-hackin-hank", "009-safety-sam",
+    # Route A humor/faith/patriotic/southern live Jan 1 2027
+    "help-me-buy-my-nuts-black-tee", "certified-nut-inspector-black-tee",
+    "squirrel-dad-black-tee", "got-nuts-black-tee",
+    "built-in-america-1776-2026-tee", "hold-my-sweet-tea-tee",
+    "faith-tote-colossians-3-23",
 }
 
 
 def write_shirts() -> int:
     note = ("Live now: Nutty Buddy Face & Tail, Nutmeg Shares, the "
-            "faith & trade tees, Siteworx company shirts, and GROSS MODE "
+            "faith & trade tees, the Nutty humor tees, Built in America, "
+            "Hold My Sweet Tea, the faith tote, Siteworx company shirts, "
+            "and GROSS MODE "
             "Series One front/back tees — printed "
             "to order and shipped by NinjaPOD, pick your size at "
             "checkout. Cards marked dropping soon load into the store "
